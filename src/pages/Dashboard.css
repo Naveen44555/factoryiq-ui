@@ -1,0 +1,236 @@
+.dashboard-container {
+  animation: fadeIn 0.5s ease-out;
+}
+
+.dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-bottom: 40px;
+}
+
+.dashboard-title h1 {
+  margin: 0;
+  font-size: 32px;
+  font-weight: 800;
+  color: #2e1065;
+  letter-spacing: -1px;
+}
+
+.dashboard-title p {
+  margin: 6px 0 0;
+  color: #7c3aed;
+  font-size: 15px;
+  font-weight: 500;
+}
+
+/* Metrics Grid */
+.metrics-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 24px;
+  margin-bottom: 40px;
+}
+
+.metric-card {
+  background: #ffffff;
+  border: 1px solid #ede9fe;
+  border-radius: 20px;
+  padding: 24px;
+  position: relative;
+  transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  box-shadow: 0 4px 20px rgba(139, 92, 246, 0.04);
+}
+
+.metric-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 30px rgba(139, 92, 246, 0.1);
+  border-color: #d8b4fe;
+}
+
+.metric-icon-wrapper {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 20px;
+}
+
+.metric-icon {
+  width: 54px;
+  height: 54px;
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px;
+}
+
+.metric-trend {
+  font-size: 13px;
+  font-weight: 700;
+  padding: 6px 12px;
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.trend-up {
+  color: #059669;
+  background: #d1fae5;
+}
+
+.trend-down {
+  color: #dc2626;
+  background: #fee2e2;
+}
+
+.metric-info h3 {
+  margin: 0 0 8px 0;
+  font-size: 15px;
+  color: #8b5cf6;
+  font-weight: 600;
+}
+
+.metric-info h2 {
+  margin: 0;
+  font-size: 32px;
+  color: #2e1065;
+  font-weight: 800;
+  letter-spacing: -0.5px;
+}
+
+/* Charts Level */
+.charts-grid {
+  display: grid;
+  grid-template-columns: 2fr 1.2fr;
+  gap: 24px;
+}
+
+.chart-card {
+  background: #ffffff;
+  border: 1px solid #ede9fe;
+  border-radius: 20px;
+  padding: 30px;
+  box-shadow: 0 4px 20px rgba(139, 92, 246, 0.04);
+}
+
+.chart-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.chart-header h3 {
+  margin: 0;
+  font-size: 20px;
+  color: #2e1065;
+  font-weight: 800;
+  letter-spacing: -0.5px;
+}
+
+.btn-primary {
+  background: #8b5cf6;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 10px;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 4px 15px rgba(139, 92, 246, 0.3);
+  transition: all 0.2s;
+}
+.btn-primary:hover {
+  background: #7c3aed;
+  box-shadow: 0 6px 20px rgba(139, 92, 246, 0.4);
+  transform: translateY(-2px);
+}
+
+.chart-actions select {
+  background: #fdfcff;
+  color: #5b21b6;
+  border: 1px solid #ede9fe;
+  padding: 8px 14px;
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 700;
+  outline: none;
+  cursor: pointer;
+  transition: all 0.2s;
+  box-shadow: 0 2px 4px rgba(139, 92, 246, 0.05);
+}
+.chart-actions select:hover {
+  border-color: #d8b4fe;
+  background: #ffffff;
+}
+
+/* OEE */
+.oee-details {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-top: 24px;
+}
+
+.oee-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 12px;
+  border-bottom: 1px solid #f5f3ff;
+}
+
+.oee-item:last-child {
+  border-bottom: none;
+}
+
+.oee-label {
+  color: #8b5cf6;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.oee-value {
+  font-weight: 800;
+  font-size: 16px;
+  color: #2e1065;
+}
+
+/* Custom Tooltip */
+.custom-tooltip {
+  background: #ffffff;
+  border: 1px solid #ede9fe;
+  padding: 16px;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(139, 92, 246, 0.15);
+}
+
+.custom-tooltip .label {
+  color: #8b5cf6;
+  margin: 0 0 10px 0;
+  font-size: 13px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.custom-tooltip .intro {
+  margin: 0;
+  color: #7c3aed;
+  font-weight: 800;
+  font-size: 18px;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(15px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@media (max-width: 1024px) {
+  .charts-grid {
+    grid-template-columns: 1fr;
+  }
+}
